@@ -911,7 +911,7 @@
   },
   "223037082": {
     "status": "Active",
-    "price": 444500,
+    "price": 443900,
     "address": "425 Canyon Trl, Carol Stream, IL 60188"
   },
   "223847792": {
@@ -1163,5 +1163,10 @@
     "status": "Active",
     "price": 419900,
     "address": "616 Clearmont Dr, Elk Grove Village, IL 60007"
+  },
+  "228421031": {
+    "status": "Active",
+    "price": 440000,
+    "address": "7461 Brookside Dr, Hanover Park, IL 60133"
   }
 }
