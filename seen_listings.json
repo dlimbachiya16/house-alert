@@ -1193,5 +1193,10 @@
     "status": "Active",
     "price": 300000,
     "address": "2039 Cherry Ave, Hanover Park, IL 60133"
+  },
+  "228789008": {
+    "status": "Active",
+    "price": 395000,
+    "address": "707 Lacy Ave, Streamwood, IL 60107"
   }
 }
