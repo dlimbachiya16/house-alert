@@ -1198,5 +1198,15 @@
     "status": "Active",
     "price": 395000,
     "address": "707 Lacy Ave, Streamwood, IL 60107"
+  },
+  "228795327": {
+    "status": "Active",
+    "price": 450000,
+    "address": "4537 Crab Orchard Dr, Hoffman Estates, IL 60192"
+  },
+  "228808338": {
+    "status": "Coming Soon",
+    "price": 449000,
+    "address": "1030 Spring Cove Dr, Schaumburg, IL 60193"
   }
 }
