@@ -1208,5 +1208,10 @@
     "status": "Coming Soon",
     "price": 449000,
     "address": "1030 Spring Cove Dr, Schaumburg, IL 60193"
+  },
+  "228272026": {
+    "status": "Active",
+    "price": 375000,
+    "address": "724 Wildwood Ln, Streamwood, IL 60107"
   }
 }
