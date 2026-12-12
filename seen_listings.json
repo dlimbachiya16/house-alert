@@ -1051,7 +1051,7 @@
   },
   "224852808": {
     "status": "Active",
-    "price": 369900,
+    "price": 359900,
     "address": "246 Greenbriar St, Elk Grove Village, IL 60007"
   },
   "225104026": {
@@ -1213,5 +1213,20 @@
     "status": "Active",
     "price": 375000,
     "address": "724 Wildwood Ln, Streamwood, IL 60107"
+  },
+  "228832410": {
+    "status": "Active",
+    "price": 399900,
+    "address": "530 Maywood Ln, Hoffman Estates, IL 60169"
+  },
+  "228823017": {
+    "status": "Active",
+    "price": 379900,
+    "address": "203 Burnside Cir, Bartlett, IL 60103"
+  },
+  "228838073": {
+    "status": "Active",
+    "price": 389000,
+    "address": "121 Elm Ln, Streamwood, IL 60107"
   }
 }
