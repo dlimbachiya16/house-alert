@@ -1116,7 +1116,7 @@
   },
   "226605922": {
     "status": "Active",
-    "price": 388000,
+    "price": 386000,
     "address": "318 E Maple Ave, Roselle, IL 60172"
   },
   "226728100": {
@@ -1238,5 +1238,10 @@
     "status": "Active",
     "price": 410000,
     "address": "1310 Spinnaker Ln, Hanover Park, IL 60133"
+  },
+  "228936558": {
+    "status": "Coming Soon",
+    "price": 0,
+    "address": "1470 Armstrong Ln, Elk Grove Village, IL 60007"
   }
 }
