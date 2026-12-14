@@ -1228,5 +1228,15 @@
     "status": "Active",
     "price": 389000,
     "address": "121 Elm Ln, Streamwood, IL 60107"
+  },
+  "228928867": {
+    "status": "Active",
+    "price": 390000,
+    "address": "4537 Crab Orchard Dr, Hoffman Estates, IL 60192"
+  },
+  "227088665": {
+    "status": "Active",
+    "price": 410000,
+    "address": "1310 Spinnaker Ln, Hanover Park, IL 60133"
   }
 }
