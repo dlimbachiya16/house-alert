@@ -951,7 +951,7 @@
   },
   "223950346": {
     "status": "Active",
-    "price": 410000,
+    "price": 395000,
     "address": "5224 Arlington Cir, Hanover Park, IL 60133"
   },
   "223960914": {
@@ -1243,5 +1243,10 @@
     "status": "Coming Soon",
     "price": 0,
     "address": "1470 Armstrong Ln, Elk Grove Village, IL 60007"
+  },
+  "229054842": {
+    "status": "Active",
+    "price": 425000,
+    "address": "7327 Coventry Ln, Hanover Park, IL 60133"
   }
 }
