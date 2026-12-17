@@ -1253,5 +1253,10 @@
     "status": "Active",
     "price": 449000,
     "address": "4010 Whispering Trails Dr, Hoffman Estates, IL 60192"
+  },
+  "229079828": {
+    "status": "Coming Soon",
+    "price": 450000,
+    "address": "4400 Bayside Cir, Hoffman Estates, IL 60192"
   }
 }
