@@ -1258,5 +1258,10 @@
     "status": "Coming Soon",
     "price": 450000,
     "address": "4400 Bayside Cir, Hoffman Estates, IL 60192"
+  },
+  "229102569": {
+    "status": "Active",
+    "price": 350000,
+    "address": "441 Illini Dr, Carol Stream, IL 60188"
   }
 }
